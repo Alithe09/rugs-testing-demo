@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Earth-Toned Geometric Washable Rug | Qrugs</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="product-page.css">
+</head>
+
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        Free shipping on all orders over $150 | Sustainable materials
+    </div>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <div class="nav-left">
+                <!-- Mobile Menu Toggle -->
+                <button class="menu-toggle" aria-label="Open Menu">
+                    <i class="ph ph-list"></i>
+                </button>
+                <nav class="desktop-nav">
+                    <ul>
+                        <li><a href="index.html#new">New Arrivals</a></li>
+                        <li><a href="index.html#handmade">Handmade</a></li>
+                        <li><a href="index.html#rooms">Shop by Room</a></li>
+                        <li><a href="index.html#washable">Washable</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="nav-center">
+                <a href="index.html" class="brand-logo">Qrugs.</a>
+            </div>
+
+            <div class="nav-right">
+                <button aria-label="Search"><i class="ph ph-magnifying-glass"></i></button>
+                <button aria-label="Account"><i class="ph ph-user"></i></button>
+                <a href="cart.html" aria-label="Cart" class="cart-btn" style="color: inherit; text-decoration: none;">
+                    <i class="ph ph-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobile-menu">
+        <div class="mobile-menu-header">
+            <span class="brand-logo">Qrugs.</span>
+            <button class="menu-close" id="close-mobile-menu" aria-label="Close Menu"><i class="ph ph-x"></i></button>
+        </div>
+        <nav class="mobile-nav">
+            <ul>
+                <li><a href="index.html#new">New Arrivals</a></li>
+                <li><a href="index.html#handmade">Handmade</a></li>
+                <li><a href="index.html#rooms">Shop by Room</a></li>
+                <li><a href="index.html#washable">Washable</a></li>
+                <li class="nav-divider"></li>
+                <li><a href="#account"><i class="ph ph-user"></i> Account</a></li>
+                <li><a href="#support"><i class="ph ph-info"></i> Support</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main class="product-page-main">
+
+        <!-- Breadcrumbs -->
+        <div class="container breadcrumbs">
+            <a href="index.html">Home</a> / <a href="index.html#shop">Washable</a> / <span>Earth-Toned Geometric</span>
+        </div>
+
+        <section class="container pdp-grid">
+            <!-- Image Gallery -->
+            <div class="pdp-gallery">
+                <div class="pdp-main-image">
+                    <img src="rug1.png" alt="Earth-Toned Geometric Washable Rug" id="pdp-main-img">
+                </div>
+                <div class="pdp-thumbnails">
+                    <img src="rug1.png" alt="Thumbnail 1" class="active">
+                    <img src="rug2.png" alt="Thumbnail 2">
+                </div>
+            </div>
+
+            <!-- Product Info -->
+            <div class="pdp-details">
+                <div class="trust-badge-row">
+                    <span class="trust-tag"><i class="ph ph-recycle"></i> Washable</span>
+                    <span class="trust-tag"><i class="ph ph-leaf"></i> Eco-Friendly</span>
+                </div>
+
+                <h1 class="pdp-title">Earth-Toned Geometric Washable Rug</h1>
+
+                <div class="product-rating">
+                    <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i
+                        class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                    <span>128 Reviews</span>
+                </div>
+
+                <p class="pdp-price">$249.00</p>
+
+                <p class="pdp-description">
+                    This premium, washable rug is crafted from sustainable materials, perfect for bustling households.
+                    Its deep, earthy tones bring a grounding energy to any living space or bedroom. Designed to
+                    withstand spills and pet accidents, simply toss the top cover in your home washing machine.
+                </p>
+
+                <!-- Configuration Options -->
+                <form class="pdp-form" id="add-to-cart-form" action="cart.html" method="GET">
+
+                    <div class="option-group">
+                        <label for="pdp-size">Size Guide</label>
+                        <select id="pdp-size" name="size">
+                            <option value="3x5">3' x 5' Area Rug</option>
+                            <option value="5x7" selected>5' x 7' Area Rug</option>
+                            <option value="8x10">8' x 10' Area Rug</option>
+                            <option value="runner">2.5' x 7' Runner</option>
+                        </select>
+                    </div>
+
+                    <div class="option-group">
+                        <label>Rug Pad Thickness</label>
+                        <div class="pad-options">
+                            <label class="pad-radio active">
+                                <input type="radio" name="pad" value="standard" checked>
+                                <span>Standard Pad</span>
+                            </label>
+                            <label class="pad-radio">
+                                <input type="radio" name="pad" value="cushioned">
+                                <span>Cushioned (+ $30)</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Urgency & Reassurance -->
+                    <div class="cro-urgency"
+                        style="margin-bottom: var(--sp-3); color: #b91c1c; font-weight: 600; font-size: 0.9375rem; display: flex; align-items: center; gap: var(--sp-2);">
+                        <i class="ph-fill ph-fire"></i> High Demand: Only 3 left in stock!
+                    </div>
+
+                    <div class="pdp-actions">
+                        <div class="quantity-selector">
+                            <button type="button" class="qty-btn minus"><i class="ph ph-minus"></i></button>
+                            <input type="number" id="pdp-qty" value="1" min="1" max="10">
+                            <button type="button" class="qty-btn plus"><i class="ph ph-plus"></i></button>
+                        </div>
+                        <button type="button" class="btn btn-primary add-cart-large" id="pdp-add-to-cart">
+                            Add to Cart - <span id="pdp-btn-price">$249.00</span>
+                        </button>
+                    </div>
+
+                    <!-- Trust Badges below CTA -->
+                    <div class="cro-trust-badges"
+                        style="display: flex; gap: var(--sp-4); justify-content: center; margin-bottom: var(--sp-8); color: var(--clr-text-muted); font-size: 0.875rem;">
+                        <span style="display:flex; align-items:center; gap:4px;"><i class="ph ph-shield-check"
+                                style="color:var(--clr-primary);"></i> Secure Checkout</span>
+                        <span style="display:flex; align-items:center; gap:4px;"><i class="ph ph-plant"
+                                style="color:var(--clr-primary);"></i> Carbon Neutral</span>
+                    </div>
+
+                </form>
+
+                <div class="shipping-info-box">
+                    <p><i class="ph ph-truck"></i> <strong>Ships in 24 hours.</strong> Free Shipping on this item.</p>
+                    <p><i class="ph ph-arrow-u-up-left"></i> Free Returns within 30 days.</p>
+                </div>
+
+                <!-- Accordions for deeper info -->
+                <div class="pdp-accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Care Instructions</span>
+                            <i class="ph ph-caret-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Machine wash cold in a standard washing machine. Tumble dry on low or air dry. Do not
+                                bleach. The rug cover is designed to easily separate from the pad.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Materials & Specs</span>
+                            <i class="ph ph-caret-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Top Cover: 100% Recycled Polyester.<br>Rug Pad: Non-slip natural rubber.<br>Thickness:
+                                1/8" (Standard) or 3/8" (Cushioned).</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Cross-Sell Section -->
+        <section class="collection-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>You May Also Like</h2>
+                </div>
+
+                <div class="product-grid" style="grid-template-columns: repeat(3, 1fr);">
+
+                    <div class="product-card">
+                        <a href="#" style="text-decoration:none; color:inherit;">
+                            <div class="product-image-wrapper">
+                                <img src="rug2.png" alt="Premium Neutral Shag Rug" class="product-image">
+                                <span class="product-badge premium">Premium</span>
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-title">Premium Neutral Shag Rug</h3>
+                                <p class="product-price">$499.00</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="product-card">
+                        <a href="#" style="text-decoration:none; color:inherit;">
+                            <div class="product-image-wrapper">
+                                <img src="rug3.png" alt="Kids Rug" class="product-image">
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-title">Playful Soft Kids Room Rug</h3>
+                                <p class="product-price">$189.00</p>
+                            </div>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h2>Qrugs.</h2>
+                <p>Sustainable, premium rugs for the modern home.</p>
+                <div class="social-links">
+                    <a href="#"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="#"><i class="ph ph-pinterest-logo"></i></a>
+                    <a href="#"><i class="ph ph-facebook-logo"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#">All Rugs</a></li>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Best Sellers</a></li>
+                    <li><a href="#">Room Guide</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Size Guide</a></li>
+                    <li><a href="#">Care Instructions</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Returns</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Stay Inspired</h4>
+                <p>Join our newsletter for 10% off your first order.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">→</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 Qrugs. All rights reserved.</p>
+            <div class="trust-badges-small">
+                <i class="ph-fill ph-shield-check"></i> Secure Checkout
+            </div>
+        </div>
+    </footer>
+
+    <script src="pdp.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
